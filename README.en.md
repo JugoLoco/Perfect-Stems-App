@@ -47,6 +47,7 @@
 - **No length limit:** it works in parts. If you stop it or the power goes out, it picks up from there.
 - **Less reverb:** keep it, reduce it gently or take most of it out.
 - **GPU, CPU or both:** it picks what is fastest on your PC, and rests when the GPU gets hot.
+- **Updates itself:** it downloads the new version, checks that it is genuine and installs it when you close your DAW. You can turn this off.
 
 ## How to use it
 
@@ -63,7 +64,11 @@
 > [!IMPORTANT]
 > Windows will say it doesn't recognize the program, because it has no paid signature. Download it only from this page, compare its SHA-256 with the published one, then choose **More info** and **Run anyway**.
 
-You need 64-bit Windows 10 or 11, a DAW that supports VST3, and 1.5 to 4 GB of disk space. A DirectX 12 GPU is recommended. Without one it uses the CPU, which is much slower.
+You need 64-bit Windows 10 or 11, a DAW that supports VST3, and 1.5 to 4 GB of disk space. A DirectX 12 GPU is recommended. Without one it uses the CPU, which is much slower. It uses the internet to download the models and to look for new versions.
+
+### Updates
+
+When you open your DAW, and once a day, Perfect Stems checks this page for a new version. If there is one, it downloads it, checks that it is genuine and installs it when you close your DAW, replacing the old one. Windows may ask for permission. It doesn't touch your projects, tracks or models, and it doesn't send your audio or any of your data. To turn it off, click the JugoLoco logo and untick **Actualizarse sola**.
 
 > [!NOTE]
 > Perfect Stems is tested in Cubase 15 on Windows. Other DAWs that support VST3 should work but have not been tested. Hi-hat and cymbals still bleed into each other a little.
@@ -72,12 +77,23 @@ You need 64-bit Windows 10 or 11, a DAW that supports VST3, and 1.5 to 4 GB of d
 
 © 2026 JugoLoco. All rights reserved. Perfect Stems is free to use. The program and its code may not be modified, sold or republished without permission. It comes with no warranty.
 
-**The separation models belong to other authors and do not come with the program.** Each model has its author's terms: check them before using the tracks in paid work. The plugin downloads them from where they were published:
+**The separation models belong to other authors and do not come with the program.** The plugin downloads them from where they were published:
 
 - **Main, BS-RoFormer SW:** shared by jarredou. Network by lucidrains and ByteDance. From [intersect-stem-models](https://github.com/tucktuckg00se/intersect-stem-models).
 - **Drums, DrumSep:** by aufr33 and jarredou. Network by KUIELab. From [mdxnet-infer](https://github.com/openmirlab/mdxnet-infer), by openmirlab.
 - **Winds and organ, MVSep Mega 53:** by Roman Solovyev (ZFTurbo) and MVSep. From [intersect-stem-models](https://github.com/tucktuckg00se/intersect-stem-models).
 - **Dry vocals, dereverb_room:** by anvuew, in the audiojs version. From [dereverb-room](https://huggingface.co/audiojs/dereverb-room).
+
+**What each model allows.** The program being free does not give you permission to use the models in paid work. This is what their pages say, as seen on December 27, 2026:
+
+| Model | Terms |
+|---|---|
+| **Main** | We found no published license |
+| **Drums** | No license from its authors. openmirlab asks for non-commercial use only |
+| **Winds and organ** | Its page does not state a license |
+| **Dry vocals** | GPL-3.0 |
+
+If you plan to use the tracks in paid work, ask the model's author for permission first.
 
 If you are one of the authors and want something changed, [open an issue](https://github.com/JugoLoco/Perfect-Stems-App/issues).
 

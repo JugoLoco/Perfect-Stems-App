@@ -56,6 +56,7 @@
 - **Sin límite de duración:** trabaja por partes. Si la frenás o se corta la luz, sigue desde ahí.
 - **Menos reverb:** la dejás, la sacás suave o la sacás fuerte.
 - **GPU, CPU o las dos:** elige lo más rápido para tu PC, y descansa cuando la GPU se calienta.
+- **Se actualiza sola:** baja la versión nueva, comprueba que sea la verdadera y la instala cuando cerrás el DAW. Se puede apagar.
 
 ## Cómo se usa
 
@@ -92,7 +93,7 @@ El plugin trae una guía con dibujos: tocá el logo de JugoLoco, abajo a la dere
 | **Programa** | Un DAW que use VST3 |
 | **Disco** | De 1,5 a 4 GB, según los motores que elijas |
 | **GPU** | Conviene una con DirectX 12. Sin ella anda con la CPU, mucho más lento |
-| **Internet** | Solo para bajar los motores |
+| **Internet** | Para bajar los motores y para buscar versiones nuevas |
 
 ## Qué esperar
 
@@ -110,7 +111,18 @@ El plugin trae una guía con dibujos: tocá el logo de JugoLoco, abajo a la dere
 <summary><b>¿Mi audio se sube a internet?</b></summary>
 <br>
 
-No. Todo se separa en tu computadora. Internet hace falta solo para bajar los motores, una vez.
+No. Todo se separa en tu computadora. Internet se usa para dos cosas: bajar los motores, una vez, y buscar versiones nuevas del programa.
+</details>
+
+<details>
+<summary><b>¿Cómo se actualiza?</b></summary>
+<br>
+
+Al abrir tu DAW y una vez por día, Perfect Stems se fija en esta página si hay una versión nueva. Si la hay, la baja, comprueba que sea la verdadera y la instala cuando cerrás el DAW, en lugar de la anterior. Windows puede pedirte permiso.
+
+No toca tus proyectos, tus pistas ni los motores, y no manda tu audio ni datos tuyos.
+
+Para apagarlo, tocá el logo de JugoLoco y destildá **Actualizarse sola**.
 </details>
 
 <details>
@@ -161,12 +173,23 @@ En Windows, desde **Configuración**, **Aplicaciones**, **Perfect Stems**. Los m
 
 © 2026 JugoLoco. Todos los derechos reservados. Perfect Stems es gratis para usar. El programa y su código no se pueden modificar, vender ni volver a publicar sin permiso. Viene sin garantía.
 
-**Los motores son de otros autores y no vienen con el programa.** El plugin los baja de donde fueron publicados. Perfect Stems existe gracias a ellos. Cada motor tiene las condiciones de su autor: revisalas si vas a usar las pistas en un trabajo pago.
+**Los motores son de otros autores y no vienen con el programa.** El plugin los baja de donde fueron publicados. Perfect Stems existe gracias a ellos.
 
 - **Principal, BS-RoFormer SW:** compartido por jarredou. La red es de lucidrains y ByteDance. Viene de [intersect-stem-models](https://github.com/tucktuckg00se/intersect-stem-models).
 - **Batería, DrumSep:** de aufr33 y jarredou. La red es de KUIELab. Viene de [mdxnet-infer](https://github.com/openmirlab/mdxnet-infer), de openmirlab.
 - **Vientos y órgano, MVSep Mega 53:** de Roman Solovyev (ZFTurbo) y MVSep. Viene de [intersect-stem-models](https://github.com/tucktuckg00se/intersect-stem-models).
 - **Voz sin reverb, dereverb_room:** de anvuew, en la versión de audiojs. Viene de [dereverb-room](https://huggingface.co/audiojs/dereverb-room).
+
+**Qué permite cada motor.** Que el programa sea gratis no da permiso para usar los motores en trabajos pagos. Esto es lo que publican sus páginas, visto el 27 de diciembre de 2026:
+
+| Motor | Condiciones |
+|---|---|
+| **Principal** | No encontramos una licencia publicada |
+| **Batería** | Sin licencia de sus autores. openmirlab pide usarlo solo sin fines comerciales |
+| **Vientos y órgano** | Su página no aclara la licencia |
+| **Voz sin reverb** | GPL-3.0 |
+
+Si vas a usar las pistas en un trabajo pago, pedile permiso antes al autor del motor.
 
 Si sos autor de alguno y querés que cambie algo, [abrí un aviso](https://github.com/JugoLoco/Perfect-Stems-App/issues).
 
