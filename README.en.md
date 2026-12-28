@@ -5,17 +5,17 @@
 <h3 align="center">Split a song or a drum recording into tracks without leaving your DAW</h3>
 
 <p align="center">
-  A free VST3 plugin for Windows. It runs on your PC: your audio is never uploaded.
+  A free VST3 plugin for Windows, Linux and Mac. It runs on your computer: your audio is never uploaded.
 </p>
 
 <p align="center">
-  <a href="https://github.com/JugoLoco/Perfect-Stems-App/releases/latest"><img src="imagenes/download.png" alt="Download for Windows" height="54"></a>
+  <a href="https://github.com/JugoLoco/Perfect-Stems-App/releases/latest"><img src="imagenes/download.png" alt="Download" height="54"></a>
   &nbsp;
   <a href="https://cafecito.app/jugoloco"><img src="imagenes/coffee.png" alt="Buy me a coffee" height="54"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20and%2011-5ce1ff?style=flat-square&labelColor=0d1233" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/for-Windows%2C%20Linux%20and%20Mac-5ce1ff?style=flat-square&labelColor=0d1233" alt="For Windows, Linux and Mac">
   <img src="https://img.shields.io/badge/format-VST3-c58bff?style=flat-square&labelColor=0d1233" alt="VST3 format">
   <img src="https://img.shields.io/badge/version-1.0-6bffb8?style=flat-square&labelColor=0d1233" alt="Version 1.0">
   <img src="https://img.shields.io/badge/price-free-ffc857?style=flat-square&labelColor=0d1233" alt="Free">
@@ -57,21 +57,67 @@
 
 ## Install
 
-1. **Download the `.exe` installer** from the [latest release](https://github.com/JugoLoco/Perfect-Stems-App/releases/latest).
+Everything is in the [latest release](https://github.com/JugoLoco/Perfect-Stems-App/releases/latest). Pick the file for your system:
+
+| System | File |
+|---|---|
+| **Windows** | `Perfect-Stems-1.0.0.exe` |
+| **Linux** | `Perfect-Stems-1.0.0-linux-x86_64.run` |
+| **Mac** | `Perfect-Stems-1.0.0-mac.pkg` |
+
+> [!WARNING]
+> **The Mac version has not been tested on any Mac yet.** On Linux, dry vocals, the graphics card and a real DAW are still untested. See [What has been tested](#what-has-been-tested).
+
+### Windows
+
+1. **Download the `.exe` installer.**
 2. **Close your DAW and run the installer.** The plugin goes to the folder where programs look for VST3 plugins.
 3. **Open your DAW and add Perfect Stems to a track.** The first time, you choose which models to download and where to keep them.
 
 > [!IMPORTANT]
 > Windows will say it doesn't recognize the program, because it has no paid signature. Download it only from this page, compare its SHA-256 with the published one, then choose **More info** and **Run anyway**.
 
-You need 64-bit Windows 10 or 11, a DAW that supports VST3, and 1.5 to 4 GB of disk space. A DirectX 12 GPU is recommended. Without one it uses the CPU, which is much slower. It uses the internet to download the models and to look for new versions.
+### Linux
+
+1. **Download the `.run` file** and close your DAW.
+2. **Open a terminal** in that folder and run:
+   ```
+   sh Perfect-Stems-1.0.0-linux-x86_64.run
+   ```
+3. **Open your DAW and add Perfect Stems to a track.** The first time, you choose which models to download.
+
+It goes to your user's `.vst3` folder and doesn't ask for an administrator password. In Reaper, **Enviar a Reaper** adds the tracks in the right place. In other DAWs, drag them in. To remove it, run the same command with `--sacar` at the end.
+
+### Mac
+
+1. **Download the `.pkg` file,** close your DAW and open it. Your Mac will say Apple couldn't verify it, because it has no paid Apple signature. Close that message.
+2. **Open System Settings, Privacy & Security,** and click **Open Anyway**. The button is there for about an hour, and your Mac may ask for your password. Do this only if you downloaded the file from this page.
+3. **Follow the installer.** The plugin goes to your user's plug-in folder.
+4. **Open your DAW and add Perfect Stems to a track.** Logic and GarageBand don't support VST3.
+
+To remove it, delete `Perfect Stems.vst3` from `~/Library/Audio/Plug-Ins/VST3`.
+
+### Requirements
+
+- **Windows:** 64-bit Windows 10 or 11.
+- **Linux:** 64-bit (x86_64) Ubuntu 22.04, Debian 12, Fedora 36 or newer.
+- **Mac:** macOS 13 or newer, Apple silicon or Intel.
+
+You also need a DAW that supports VST3 and 1.5 to 4 GB of disk space. A GPU is recommended: DirectX 12 on Windows, Vulkan on Linux, or Apple silicon with macOS 14. Without one it uses the CPU, which is much slower. It uses the internet to download the models and to look for new versions.
 
 ### Updates
 
 When you open your DAW, and once a day, Perfect Stems checks this page for a new version. If there is one, it downloads it, checks that it is genuine and installs it when you close your DAW, replacing the old one. Windows may ask for permission. It doesn't touch your projects, tracks or models, and it doesn't send your audio or any of your data. To turn it off, click the JugoLoco logo and untick **Actualizarse sola**.
 
-> [!NOTE]
-> Perfect Stems is tested in Cubase 15 on Windows. Other DAWs that support VST3 should work but have not been tested. Hi-hat and cymbals still bleed into each other a little.
+## What has been tested
+
+| System | Tested | Not tested yet |
+|---|---|---|
+| **Windows** | Cubase 15 | Other DAWs |
+| **Linux** | On Ubuntu 24.04, using the CPU: the window, separating, dragging, installing and updating | Dry vocals, the graphics card and a real DAW, Reaper included |
+| **Mac** | Nothing yet: it was built without a Mac | Everything |
+
+Hi-hat and cymbals still bleed into each other a little. If something doesn't work, [open an issue](https://github.com/JugoLoco/Perfect-Stems-App/issues) and attach the log.
 
 ## Rights and credits
 

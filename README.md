@@ -5,17 +5,17 @@
 <h3 align="center">Separá una canción o una batería en pistas, sin salir de tu DAW</h3>
 
 <p align="center">
-  Plugin VST3 para Windows, gratis. Trabaja en tu PC: tu audio no se sube a ningún lado.
+  Plugin VST3 para Windows, Linux y Mac, gratis. Trabaja en tu PC: tu audio no se sube a ningún lado.
 </p>
 
 <p align="center">
-  <a href="https://github.com/JugoLoco/Perfect-Stems-App/releases/latest"><img src="imagenes/descargar.png" alt="Descargar para Windows" height="54"></a>
+  <a href="https://github.com/JugoLoco/Perfect-Stems-App/releases/latest"><img src="imagenes/descargar.png" alt="Descargar" height="54"></a>
   &nbsp;
   <a href="https://cafecito.app/jugoloco"><img src="imagenes/cafecito.png" alt="Invitar un cafecito" height="54"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20y%2011-5ce1ff?style=flat-square&labelColor=0d1233" alt="Windows 10 y 11">
+  <img src="https://img.shields.io/badge/para-Windows%2C%20Linux%20y%20Mac-5ce1ff?style=flat-square&labelColor=0d1233" alt="Para Windows, Linux y Mac">
   <img src="https://img.shields.io/badge/formato-VST3-c58bff?style=flat-square&labelColor=0d1233" alt="Formato VST3">
   <img src="https://img.shields.io/badge/versi%C3%B3n-1.0-6bffb8?style=flat-square&labelColor=0d1233" alt="Versión 1.0">
   <img src="https://img.shields.io/badge/precio-gratis-ffc857?style=flat-square&labelColor=0d1233" alt="Gratis">
@@ -73,12 +73,45 @@ El plugin trae una guía con dibujos: tocá el logo de JugoLoco, abajo a la dere
 
 ## Instalar
 
-1. **Bajá el instalador** `.exe` de la [última versión](https://github.com/JugoLoco/Perfect-Stems-App/releases/latest).
+Todo se baja de la [última versión](https://github.com/JugoLoco/Perfect-Stems-App/releases/latest). Elegí el archivo de tu sistema:
+
+| Sistema | Archivo |
+|---|---|
+| **Windows** | `Perfect-Stems-1.0.0.exe` |
+| **Linux** | `Perfect-Stems-1.0.0-linux-x86_64.run` |
+| **Mac** | `Perfect-Stems-1.0.0-mac.pkg` |
+
+> [!WARNING]
+> **La versión de Mac todavía no se probó en ninguna Mac.** En Linux falta probar la voz sin reverb, la placa de video y un DAW real. El detalle está en [Qué se probó](#qué-se-probó).
+
+### Windows
+
+1. **Bajá el instalador** `.exe`.
 2. **Cerrá tu DAW y abrí el instalador.** El plugin queda en la carpeta donde los programas buscan los VST3.
 3. **Abrí tu DAW y poné Perfect Stems en una pista.** La primera vez elegís qué motores bajar y en qué carpeta.
 
 > [!IMPORTANT]
 > Windows va a avisar que no conoce el programa, porque no tiene firma paga. Bajalo solo de esta página, compará su huella SHA-256 con la publicada, y ahí tocá **Más información** y **Ejecutar de todas formas**.
+
+### Linux
+
+1. **Bajá el archivo** `.run` y cerrá tu DAW.
+2. **Abrí una terminal** en la carpeta donde quedó y escribí:
+   ```
+   sh Perfect-Stems-1.0.0-linux-x86_64.run
+   ```
+3. **Abrí tu DAW y poné Perfect Stems en una pista.** La primera vez elegís qué motores bajar.
+
+Queda en la carpeta `.vst3` de tu usuario y no pide clave de administrador. En Reaper, **Enviar a Reaper** suma las pistas en su lugar. En los demás, las arrastrás.
+
+### Mac
+
+1. **Bajá el archivo** `.pkg`, cerrá tu DAW y abrilo. Tu Mac va a avisar que Apple no pudo comprobarlo, porque no lleva la firma paga de Apple. Cerrá ese aviso.
+2. **Abrí Configuración del Sistema, Privacidad y seguridad,** y tocá **Abrir de todos modos**. El botón está durante una hora después del aviso, y puede pedirte tu clave. Hacelo solo si lo bajaste de esta página.
+3. **Seguí los pasos del instalador.** Queda en la carpeta de plugins de tu usuario.
+4. **Abrí tu DAW y poné Perfect Stems en una pista.** Logic y GarageBand no usan VST3.
+
+### Los motores
 
 <p align="center">
   <img src="imagenes/motores.png" alt="La lista de motores para bajar, con lo que hace cada uno, cuánto pesa y de dónde viene" width="760"><br>
@@ -89,10 +122,12 @@ El plugin trae una guía con dibujos: tocá el logo de JugoLoco, abajo a la dere
 
 | Parte | Qué hace falta |
 |---|---|
-| **Sistema** | Windows 10 u 11 de 64 bits |
+| **Windows** | 10 u 11 de 64 bits |
+| **Linux** | De 64 bits (x86_64): Ubuntu 22.04, Debian 12, Fedora 36 o más nuevos |
+| **Mac** | macOS 13 o más nuevo, con procesador Apple o Intel |
 | **Programa** | Un DAW que use VST3 |
 | **Disco** | De 1,5 a 4 GB, según los motores que elijas |
-| **GPU** | Conviene una con DirectX 12. Sin ella anda con la CPU, mucho más lento |
+| **GPU** | Conviene. Con DirectX 12 en Windows, con Vulkan en Linux, y en Mac con procesador Apple y macOS 14. Sin ella anda con la CPU, mucho más lento |
 | **Internet** | Para bajar los motores y para buscar versiones nuevas |
 
 ## Qué esperar
@@ -102,8 +137,15 @@ El plugin trae una guía con dibujos: tocá el logo de JugoLoco, abajo a la dere
 - **Reverb:** sacarla fuerte acorta las notas largas y puede sumar un soplido. En suave casi no se nota.
 - **MIDI:** si tu proyecto cambia de tempo, desde ahí se corre. La ventana te avisa.
 
-> [!NOTE]
-> Perfect Stems está probado en Cubase 15 con Windows. En otros DAW que usen VST3 debería andar, pero no se probó.
+## Qué se probó
+
+| Sistema | Probado | Falta probar |
+|---|---|---|
+| **Windows** | Cubase 15 | Otros DAW |
+| **Linux** | En Ubuntu 24.04, con la CPU: la ventana, separar, arrastrar, instalar y actualizar | La voz sin reverb, la placa de video y un DAW real, Reaper incluido |
+| **Mac** | Nada todavía: se armó sin una Mac | Todo |
+
+Si algo no te anda, [abrí un aviso](https://github.com/JugoLoco/Perfect-Stems-App/issues) y adjuntá el registro. Lo encontrás en **Ver registro**.
 
 ## Preguntas comunes
 
@@ -143,7 +185,7 @@ Sí, con la CPU. Suena igual y tarda mucho más.
 <summary><b>¿Qué Cubase hace falta para Enviar a Cubase?</b></summary>
 <br>
 
-Cubase Pro o Artist, desde la versión 14.0.20. En las demás, y en otros DAW, arrastrás las pistas al proyecto.
+Cubase Pro o Artist, desde la versión 14.0.20. En las demás, y en otros DAW, arrastrás las pistas al proyecto. En Linux no hay Cubase: está **Enviar a Reaper**.
 </details>
 
 <details>
@@ -164,7 +206,11 @@ Reintenta sola y sigue desde donde quedó, aunque cierres el DAW o apagues la PC
 <summary><b>¿Cómo lo saco?</b></summary>
 <br>
 
-En Windows, desde **Configuración**, **Aplicaciones**, **Perfect Stems**. Los motores quedan en la carpeta que elegiste. Antes de borrarla, guardá las pistas que tengas adentro.
+- **Windows:** desde **Configuración**, **Aplicaciones**, **Perfect Stems**.
+- **Linux:** `sh Perfect-Stems-1.0.0-linux-x86_64.run --sacar`
+- **Mac:** borrá `Perfect Stems.vst3` de `~/Library/Audio/Plug-Ins/VST3`.
+
+Los motores quedan en la carpeta que elegiste. Antes de borrarla, guardá las pistas que tengas adentro.
 </details>
 
 ¿Encontraste una falla o tenés una idea? [Abrí un aviso](https://github.com/JugoLoco/Perfect-Stems-App/issues).
