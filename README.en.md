@@ -21,6 +21,15 @@
   <img src="https://img.shields.io/badge/price-free-ffc857?style=flat-square&labelColor=0d1233" alt="Free">
 </p>
 
+<p align="center">
+  <a href="#what-it-separates">What it separates</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#what-has-been-tested">Tested</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="#versions">Versions</a> ·
+  <a href="#rights-and-credits">Credits</a>
+</p>
+
 <p align="center"><a href="README.md">Español</a> · The plugin's window is in Spanish for now.</p>
 
 <p align="center">
@@ -65,8 +74,8 @@ Everything is in the [latest release](https://github.com/JugoLoco/Perfect-Stems-
 | **Linux** | `Perfect-Stems-1.0.0-linux-x86_64.run` |
 | **Mac** | `Perfect-Stems-1.0.0-mac.pkg` |
 
-> [!WARNING]
-> **The Mac version has not been tested on any Mac yet.** On Linux, dry vocals, the graphics card and a real DAW are still untested. See [What has been tested](#what-has-been-tested).
+> [!NOTE]
+> Windows, Linux and Mac have been tested. What is still unchecked on each one is in [What has been tested](#what-has-been-tested).
 
 ### Windows
 
@@ -114,14 +123,27 @@ When you open your DAW, and once a day, Perfect Stems checks this page for a new
 | System | Tested | Not tested yet |
 |---|---|---|
 | **Windows** | Cubase 15 | Other DAWs |
-| **Linux** | On Ubuntu 24.04, using the CPU: the window, separating, dragging, installing and updating | Dry vocals, the graphics card and a real DAW, Reaper included |
-| **Mac** | Nothing yet: it was built without a Mac | Everything |
+| **Linux** | On Ubuntu 24.04, using the CPU: Steinberg's official VST3 validator, the window, separating, dragging, saving, installing, updating and removing | Dry vocals, the graphics card and each DAW, Reaper included |
+| **Mac** | On macOS 15, with Apple silicon and with Intel: Steinberg's official VST3 validator, the window, separating a drum recording, installing and updating | Each DAW, Cubase and Reaper included, the other models and other macOS versions |
 
 Hi-hat and cymbals still bleed into each other a little. If something doesn't work, [open an issue](https://github.com/JugoLoco/Perfect-Stems-App/issues) and attach the log.
 
+## Privacy
+
+- **Your audio never leaves your computer.** There are no accounts, ads or statistics.
+- **The internet is used for two things:** downloading the models from where their authors published them, and checking this page for a new version.
+
+## Versions
+
+| Version | Date | What it brings |
+|---|---|---|
+| **1.0** | December 28, 2026 | First public version, for Windows, Linux and Mac |
+
+The details of each one and its SHA-256 hashes are in [Releases](https://github.com/JugoLoco/Perfect-Stems-App/releases).
+
 ## Rights and credits
 
-© 2026 JugoLoco. All rights reserved. Perfect Stems is free to use. The program and its code may not be modified, sold or republished without permission. It comes with no warranty.
+© 2026-2027 JugoLoco. All rights reserved. Perfect Stems is free to use. The program and its code may not be modified, sold or republished without permission. It comes with no warranty.
 
 **The separation models belong to other authors and do not come with the program.** The plugin downloads them from where they were published:
 

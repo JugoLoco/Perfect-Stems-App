@@ -26,6 +26,8 @@
   <a href="#cómo-se-usa">Cómo se usa</a> ·
   <a href="#instalar">Instalar</a> ·
   <a href="#preguntas-comunes">Preguntas</a> ·
+  <a href="#privacidad">Privacidad</a> ·
+  <a href="#versiones">Versiones</a> ·
   <a href="#derechos-y-créditos">Créditos</a> ·
   <a href="README.en.md">English</a>
 </p>
@@ -81,8 +83,8 @@ Todo se baja de la [última versión](https://github.com/JugoLoco/Perfect-Stems-
 | **Linux** | `Perfect-Stems-1.0.0-linux-x86_64.run` |
 | **Mac** | `Perfect-Stems-1.0.0-mac.pkg` |
 
-> [!WARNING]
-> **La versión de Mac todavía no se probó en ninguna Mac.** En Linux falta probar la voz sin reverb, la placa de video y un DAW real. El detalle está en [Qué se probó](#qué-se-probó).
+> [!NOTE]
+> Windows, Linux y Mac están probados. Lo que falta revisar en cada uno está en [Qué se probó](#qué-se-probó).
 
 ### Windows
 
@@ -142,8 +144,8 @@ Queda en la carpeta `.vst3` de tu usuario y no pide clave de administrador. En R
 | Sistema | Probado | Falta probar |
 |---|---|---|
 | **Windows** | Cubase 15 | Otros DAW |
-| **Linux** | En Ubuntu 24.04, con la CPU: la ventana, separar, arrastrar, instalar y actualizar | La voz sin reverb, la placa de video y un DAW real, Reaper incluido |
-| **Mac** | Nada todavía: se armó sin una Mac | Todo |
+| **Linux** | En Ubuntu 24.04, con la CPU: el probador oficial de VST3 de Steinberg, la ventana, separar, arrastrar, guardar, instalar, actualizar y sacar | La voz sin reverb, la placa de video y cada DAW, Reaper incluido |
+| **Mac** | En macOS 15, con procesador Apple y con Intel: el probador oficial de VST3 de Steinberg, la ventana, separar una batería, instalar y actualizar | Cada DAW, Cubase y Reaper incluidos, los demás motores y otras versiones de macOS |
 
 Si algo no te anda, [abrí un aviso](https://github.com/JugoLoco/Perfect-Stems-App/issues) y adjuntá el registro. Lo encontrás en **Ver registro**.
 
@@ -215,9 +217,22 @@ Los motores quedan en la carpeta que elegiste. Antes de borrarla, guardá las pi
 
 ¿Encontraste una falla o tenés una idea? [Abrí un aviso](https://github.com/JugoLoco/Perfect-Stems-App/issues).
 
+## Privacidad
+
+- **Tu audio no sale de tu computadora.** No hay cuentas, anuncios ni estadísticas.
+- **Internet se usa para dos cosas:** bajar los motores de donde los publican sus autores y fijarse en esta página si hay una versión nueva.
+
+## Versiones
+
+| Versión | Fecha | Qué trae |
+|---|---|---|
+| **1.0** | 28 de diciembre de 2026 | Primera versión pública, para Windows, Linux y Mac |
+
+El detalle de cada una y sus huellas SHA-256 están en [Versiones publicadas](https://github.com/JugoLoco/Perfect-Stems-App/releases).
+
 ## Derechos y créditos
 
-© 2026 JugoLoco. Todos los derechos reservados. Perfect Stems es gratis para usar. El programa y su código no se pueden modificar, vender ni volver a publicar sin permiso. Viene sin garantía.
+© 2026-2027 JugoLoco. Todos los derechos reservados. Perfect Stems es gratis para usar. El programa y su código no se pueden modificar, vender ni volver a publicar sin permiso. Viene sin garantía.
 
 **Los motores son de otros autores y no vienen con el programa.** El plugin los baja de donde fueron publicados. Perfect Stems existe gracias a ellos.
 
